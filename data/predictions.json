@@ -1,152 +1,152 @@
 [
   {
-    "date": "2026-12-28",
-    "btc_pred": 49577.36,
-    "eth_pred": 1583.23
-  },
-  {
     "date": "2026-12-29",
-    "btc_pred": 49513.45,
-    "eth_pred": 1581.75
+    "btc_pred": 48204.69,
+    "eth_pred": 1552.68
   },
   {
     "date": "2026-12-30",
-    "btc_pred": 49449.53,
-    "eth_pred": 1580.27
+    "btc_pred": 48137.97,
+    "eth_pred": 1551.25
   },
   {
     "date": "2026-12-31",
-    "btc_pred": 49385.61,
-    "eth_pred": 1578.79
+    "btc_pred": 48071.25,
+    "eth_pred": 1549.82
   },
   {
     "date": "2027-01-01",
-    "btc_pred": 49321.7,
-    "eth_pred": 1577.31
+    "btc_pred": 48004.53,
+    "eth_pred": 1548.39
   },
   {
     "date": "2027-01-02",
-    "btc_pred": 49257.78,
-    "eth_pred": 1575.83
+    "btc_pred": 47937.81,
+    "eth_pred": 1546.96
   },
   {
     "date": "2027-01-03",
-    "btc_pred": 49193.87,
-    "eth_pred": 1574.35
+    "btc_pred": 47871.09,
+    "eth_pred": 1545.53
   },
   {
     "date": "2027-01-04",
-    "btc_pred": 49129.95,
-    "eth_pred": 1572.87
+    "btc_pred": 47804.37,
+    "eth_pred": 1544.1
   },
   {
     "date": "2027-01-05",
-    "btc_pred": 49066.04,
-    "eth_pred": 1571.39
+    "btc_pred": 47737.65,
+    "eth_pred": 1542.67
   },
   {
     "date": "2027-01-06",
-    "btc_pred": 49002.12,
-    "eth_pred": 1569.91
+    "btc_pred": 47670.93,
+    "eth_pred": 1541.24
   },
   {
     "date": "2027-01-07",
-    "btc_pred": 48938.21,
-    "eth_pred": 1568.43
+    "btc_pred": 47604.21,
+    "eth_pred": 1539.81
   },
   {
     "date": "2027-01-08",
-    "btc_pred": 48874.29,
-    "eth_pred": 1566.95
+    "btc_pred": 47537.48,
+    "eth_pred": 1538.38
   },
   {
     "date": "2027-01-09",
-    "btc_pred": 48810.37,
-    "eth_pred": 1565.47
+    "btc_pred": 47470.76,
+    "eth_pred": 1536.95
   },
   {
     "date": "2027-01-10",
-    "btc_pred": 48746.46,
-    "eth_pred": 1563.99
+    "btc_pred": 47404.04,
+    "eth_pred": 1535.52
   },
   {
     "date": "2027-01-11",
-    "btc_pred": 48682.54,
-    "eth_pred": 1562.51
+    "btc_pred": 47337.32,
+    "eth_pred": 1534.09
   },
   {
     "date": "2027-01-12",
-    "btc_pred": 48618.63,
-    "eth_pred": 1561.03
+    "btc_pred": 47270.6,
+    "eth_pred": 1532.66
   },
   {
     "date": "2027-01-13",
-    "btc_pred": 48554.71,
-    "eth_pred": 1559.55
+    "btc_pred": 47203.88,
+    "eth_pred": 1531.24
   },
   {
     "date": "2027-01-14",
-    "btc_pred": 48490.8,
-    "eth_pred": 1558.07
+    "btc_pred": 47137.16,
+    "eth_pred": 1529.81
   },
   {
     "date": "2027-01-15",
-    "btc_pred": 48426.88,
-    "eth_pred": 1556.59
+    "btc_pred": 47070.44,
+    "eth_pred": 1528.38
   },
   {
     "date": "2027-01-16",
-    "btc_pred": 48362.97,
-    "eth_pred": 1555.11
+    "btc_pred": 47003.72,
+    "eth_pred": 1526.95
   },
   {
     "date": "2027-01-17",
-    "btc_pred": 48299.05,
-    "eth_pred": 1553.63
+    "btc_pred": 46937.0,
+    "eth_pred": 1525.52
   },
   {
     "date": "2027-01-18",
-    "btc_pred": 48235.13,
-    "eth_pred": 1552.15
+    "btc_pred": 46870.28,
+    "eth_pred": 1524.09
   },
   {
     "date": "2027-01-19",
-    "btc_pred": 48171.22,
-    "eth_pred": 1550.67
+    "btc_pred": 46803.56,
+    "eth_pred": 1522.66
   },
   {
     "date": "2027-01-20",
-    "btc_pred": 48107.3,
-    "eth_pred": 1549.19
+    "btc_pred": 46736.84,
+    "eth_pred": 1521.23
   },
   {
     "date": "2027-01-21",
-    "btc_pred": 48043.39,
-    "eth_pred": 1547.7
+    "btc_pred": 46670.12,
+    "eth_pred": 1519.8
   },
   {
     "date": "2027-01-22",
-    "btc_pred": 47979.47,
-    "eth_pred": 1546.22
+    "btc_pred": 46603.4,
+    "eth_pred": 1518.37
   },
   {
     "date": "2027-01-23",
-    "btc_pred": 47915.56,
-    "eth_pred": 1544.74
+    "btc_pred": 46536.68,
+    "eth_pred": 1516.94
   },
   {
     "date": "2027-01-24",
-    "btc_pred": 47851.64,
-    "eth_pred": 1543.26
+    "btc_pred": 46469.96,
+    "eth_pred": 1515.51
   },
   {
     "date": "2027-01-25",
-    "btc_pred": 47787.73,
-    "eth_pred": 1541.78
+    "btc_pred": 46403.24,
+    "eth_pred": 1514.08
   },
   {
     "date": "2027-01-26",
-    "btc_pred": 47723.81,
-    "eth_pred": 1540.3
+    "btc_pred": 46336.52,
+    "eth_pred": 1512.65
+  },
+  {
+    "date": "2027-01-27",
+    "btc_pred": 46269.8,
+    "eth_pred": 1511.22
   }
 ]
